@@ -72,7 +72,7 @@ Runs the application and handles execution flow.
 ## Program Output
 
 ### Console Output
-![Program Output](screenshots/program-output.png)
+![Program Output](program-output.png)
 
 ---
 
